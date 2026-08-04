@@ -61,6 +61,25 @@ Foi feito um teste proposital pedindo detalhes sobre a mensagem **CTP001**. Como
 
 ---
 
-## 👨‍💻 Autor
+## 🤝 Agradecimentos
+- **DIO (Dio Edutech)** por fornecer este desafio inovador de IA.
+- Patrocinadores **Michael Page** por viabilizar a obtenção deste conhecimento.
+- **Google NotebookLM (Gratuito)** por tornar possível a criação deste caderno interativo.
+- **Comunidade de IA e desenvolvimento** por todos os conhecimentos compartilhados.
 
+---
+
+## 👨‍💻 Autor
 Feito com 💡 **Thais R. Garcia Simidu** e muita IA durante os estudos de Inteligência Artificial e Engenharia de Prompts.
+
+---
+
+**Última atualização:** Agosto de 2026  
+**Status:** ✅ Completo e pronto para exploração
+
+---
+
+## 🚀 Comece Agora!
+- 👉 [Leia o Contexto e Objetivos](#-objetivo-do-projeto)
+- 👉 [Explore as Fontes](#-fontes-de-dados-bases-de-conhecimento)
+- 👉 [Acesse o NotebookLM (Meu Segundo Cérebro)](https://notebook.google.com/notebook/5d9de9c1-5a38-4bde-a6ed-0c1d72d00b0f)
