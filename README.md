@@ -64,6 +64,7 @@ Foi feito um teste proposital pedindo detalhes sobre a mensagem **CTP001**. Como
 ## 🤝 Agradecimentos
 - **DIO (Dio Edutech)** por fornecer este desafio inovador de IA.
 - Patrocinadores **Michael Page** por viabilizar a obtenção deste conhecimento.
+- **Dio Agent** que me deu muita AJUDA !!
 - **Google NotebookLM (Gratuito)** por tornar possível a criação deste caderno interativo.
 - **Comunidade de IA e desenvolvimento** por todos os conhecimentos compartilhados.
 
