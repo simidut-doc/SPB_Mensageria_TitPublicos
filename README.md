@@ -1,3 +1,5 @@
+<img width="761" height="472" alt="SPBMensageria" src="https://github.com/user-attachments/assets/9e179850-79ec-485a-8b7c-42638d4db1e5" />
+
 # SPB_Mensageria_TitPublicos
 # 🧠 Second Brain: Mensageria SPB e Títulos Públicos
 
