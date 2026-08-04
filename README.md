@@ -13,7 +13,7 @@ O *turnover* (rotatividade) nas equipes agrava a situação, pois o conhecimento
 ## 🛠️ Tecnologias e IAs Utilizadas
 - **[Google NotebookLM](https://notebooklm.google.com/):** Motor principal do projeto (Segundo Cérebro), onde os manuais foram carregados para gerar insights, resumos e interações.
 - **[Claude (Sonnet 3.5)](https://claude.ai/):** Utilizado na etapa inicial para planejamento, descoberta das melhores fontes e elaboração dos prompts base.
-- **[Google Gemini](https://gemini.google.com/):** Utilizado para a geração da ilustração de capa do projeto.
+- **[Google Gemini (Flash 3.6)](https://gemini.google.com/):** Utilizado para a geração da ilustração de capa do projeto.
 
 ---
 
