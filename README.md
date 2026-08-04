@@ -1,4 +1,4 @@
-<img width="761" height="472" alt="SPBMensageria" src="https://github.com/user-attachments/assets/9e179850-79ec-485a-8b7c-42638d4db1e5" />
+<img width="3264" height="1312" alt="Gemini_Generated_Image_n86uqrn86uqrn86u" src="https://github.com/user-attachments/assets/baf55466-f2d6-4876-a560-f69703388c27" />
 
 # SPB_Mensageria_TitPublicos
 # 🧠 Second Brain: Mensageria SPB e Títulos Públicos
