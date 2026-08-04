@@ -5,6 +5,8 @@
 
 > **Projeto prático** criando um "Segundo Cérebro" com IA para facilitar a consulta e entendimento do Sistema de Pagamentos Brasileiro (SPB).
 
+> 🏆 **Destaque:** Foram gerados 14 artefatos de estudo para exploração, incluindo podcasts, videos, mapas mentais e tabelas dinâmicas!
+ 
 ## 🎯 Objetivo do Projeto
 Criar um **"Segundo Cérebro" no NotebookLM** para apoiar equipes de TI na sustentação e evolução de sistemas de Títulos Públicos. A ferramenta centraliza os normativos oficiais do Banco Central (BACEN), facilitando a consulta sobre a mensageria do SPB via RSFN (Rede do Sistema Financeiro Nacional), o fluxo de mensagens e a comunicação entre as Instituições Financeiras e o regulador. O objetivo é servir como uma **fonte da verdade oficial e interativa** para o time de desenvolvimento.
 
