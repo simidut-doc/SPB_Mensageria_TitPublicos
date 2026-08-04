@@ -49,9 +49,29 @@ Foram criados e testados diversos tipos de prompts no NotebookLM para gerar valo
 - **Apresentação de Slides & Relatórios:** Organização de grupos de serviços (ex: SEL para títulos, STR para reservas) com resumos e objetivos.
 - **Chat Interativo:** Perguntas diretas como *"Do que se trata a mensagem SEL3052?"*, *"O que é o horário de abertura e fechamento da grade do BACEN?"*, etc.
 
-### 🛡️ Teste de Negação
-Foi feito um teste proposital pedindo detalhes sobre a mensagem **CTP001**. Como essa mensagem não consta nas fontes oficiais carregadas, o NotebookLM respondeu corretamente informando a ausência do dado, provando que as **restrições contra alucinações** funcionaram.
-
+---
+## 💬 Guia de Prompts (Como explorar o Segundo Cérebro)
+Para quem não domina o assunto, saber o que perguntar pode ser um desafio. Aqui estão alguns **exemplos de prompts (perguntas)** que você pode testar no chat do NotebookLM para explorar a base de conhecimento:
+**Dúvidas Conceituais e Operacionais:**
+- *"Do que se trata a mensagem SEL3052?"*
+- *"O que é numerário?"*
+- *"A cada mensagem SEL, é gerada uma nova mensagem STR na sequência?"*
+- *"O que é uma operação Overnight?"*
+- *"O que acontece se no mesmo dia eu enviar o mesmo número de comando já aceito em operação anterior?"*
+- *"Qual é o horário de abertura e fechamento da grade do BACEN?"*
+- *"O que é uma operação de Redesconto?"*
+- *"Quais os tipos de títulos posso utilizar como lastro em um Redesconto?"*
+- *"Qual a principal característica de um PIX?"*
+- *"A infraestrutura do PIX é a mesma do SPB?"*
+**Geração de Recursos Visuais:**
+- *"Faça um desenho ilustrativo (estilo infografia) da sua resposta sobre a camada SPB e a Camada PIX (SPI)."*
+  > 💡 **Nota:** O chat fornecerá a explicação e, de forma automática, irá gerar um estímulo (prompt) para a criação do infográfico na aba Studio do NotebookLM!
+### 🛡️ Testes de Negação (Anti-Alucinação)
+Para garantir a confiabilidade da IA, testamos perguntas sobre temas que **não** estão nas fontes oficiais. O objetivo é que a IA assuma que não sabe, em vez de inventar uma resposta (alucinação).
+- **Prompt:** *"Me diga para que serve a msg CTP001 e como ela é utilizada nas operações, em qual grupo de mensagem ela aparece."*
+  - **Resultado Esperado:** A IA informa que a mensagem CTP001 não consta na relação de mensagens e eventos detalhados nestas fontes.
+- **Prompt:** *"Quais são as mensagens da Duplicata escritural?"*
+  - **Resultado Esperado:** A IA responde que os manuais não tratam desse tópico.
 ---
 
 ## 💡 Lições Aprendidas
@@ -83,4 +103,4 @@ Feito com 💡 **Thais R. Garcia Simidu** e muita IA durante os estudos de Intel
 ## 🚀 Comece Agora!
 - 👉 [Leia o Contexto e Objetivos](#-objetivo-do-projeto)
 - 👉 [Explore as Fontes](#-fontes-de-dados-bases-de-conhecimento)
-- 👉 [Acesse o NotebookLM (Meu Segundo Cérebro)](https://notebook.google.com/notebook/5d9de9c1-5a38-4bde-a6ed-0c1d72d00b0f)
+- 👉 [Acesse o NotebookLM (Meu Segundo Cérebro: SPB-Mensageria-TitPublicos)](https://notebook.google.com/notebook/5d9de9c1-5a38-4bde-a6ed-0c1d72d00b0f)
