@@ -87,7 +87,7 @@ Para garantir a confiabilidade da IA, testamos perguntas sobre temas que **não*
 
 ## 🤝 Agradecimentos
 - **Google NotebookLM (Gratuito)** por tornar possível a criação deste caderno interativo.
-- **ETEK Education** pela introdução a IA e possibilitar o conhecimento da ferramenta NotebookLM.
+- **ETEK Academy** pela introdução a IA e possibilitar o conhecimento da ferramenta NotebookLM.
 
 - **DIO (Dio Edutech)** por fornecer este desafio inovador de IA em um Bootcamp.
 - Patrocinadores **Michael Page** por viabilizar aprofundar este conhecimento no bootcamp.
